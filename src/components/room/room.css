@@ -1,0 +1,12 @@
+.Room {
+  padding: 16px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #e5e7eb;
+}
+
+.Room.on {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
